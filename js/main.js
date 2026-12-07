@@ -1,3 +1,4 @@
+// PART B: Change the page.
 const pageTitle = document.querySelector("#pageTitle");
 pageTitle.textContent = "Campus Cafe | Food and Drinks";
 
