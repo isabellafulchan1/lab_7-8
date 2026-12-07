@@ -1,3 +1,7 @@
+// ChatGPT was used to assist with code cleanup,
+// and testing, and as a tutoring resource to help me better
+// understand JavaScript concepts and their application.
+
 // PART B: Change the page.
 const pageTitle = document.querySelector("#pageTitle");
 pageTitle.textContent = "Campus Cafe | Food and Drinks";
